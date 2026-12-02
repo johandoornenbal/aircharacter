@@ -46,7 +46,7 @@ blocks, extremes and parameter changes. See [THIRD_PARTY.md](THIRD_PARTY.md).
 1. Play a representative passage and choose **Learn Match**.
 2. Let it collect up to 15 seconds of audible audio, or finish after at least
    3 seconds using **Finish Learning**.
-3. Toggle **A: Original / B: Processed** to compare. **Match ON/OFF** controls
+3. Toggle **Listen: Original / Listen: Processed** to compare. **Match ON/OFF** controls
    the learned compensation. **Reset Match** clears just that model's match.
 
 Matching measures original input against processed output (including wrapper
@@ -61,6 +61,23 @@ No safety limiter is added.
 Input and output trims span ±24 dB. **Link Input / Output** moves Output by the
 opposite amount when Input is edited, within the output range. This is separate
 from learned LUFS compensation.
+
+## Settings A/B and blind comparison
+
+Set up a sound and learn its LUFS match if desired, then click **Save A**.
+Repeat for **Save B**. Click **A** or **B** to switch between the snapshots.
+Each snapshot includes the selected character model, its settings and the other model banks,
+and each model's learned LUFS compensation and Match ON/OFF state.
+Saving to an occupied slot replaces that snapshot.
+
+With both slots saved, **Blind Compare** randomly assigns A and B to buttons
+**1** and **2** with equal odds for either assignment, then starts playback of
+slot **1**. The assignment stays fixed while you switch between the two
+numbered buttons. Only **1**, **2**, and **Reveal** are visible. **Reveal**
+restores the interface, highlights the active A/B slot, and keeps it playing.
+Each new blind session draws a fresh assignment.
+
+The DAW project saves both snapshots. Projects reopen in the normal view.
 
 ## Mac M2 build and installation
 
